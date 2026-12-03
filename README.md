@@ -649,3 +649,6 @@ I don't want to include too much deobfuscated BattlEye code here. Here is the `G
 
 I was just messing with this stuff after work. If you find anything interesting as well, happy to accept pull requests.
 
+### Acknowledgments
+
+Big thanks to the PZM discord server for helping me through this, especially Spook (@staticfindobject).
